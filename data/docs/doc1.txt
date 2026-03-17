@@ -1,0 +1,12 @@
+This is a sample document about artificial intelligence and machine learning.
+
+Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. Deep learning, a subset of machine learning, uses neural networks with multiple layers to progressively extract higher-level features from raw input.
+
+Key concepts in machine learning include:
+- Supervised learning
+- Unsupervised learning
+- Reinforcement learning
+- Neural networks
+- Feature engineering
+
+Machine learning has applications in various fields including computer vision, natural language processing, recommendation systems, and autonomous vehicles.
