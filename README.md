@@ -2,6 +2,8 @@
 
 A production-ready Retrieval-Augmented Generation (RAG) system built with TypeScript, LangChain, Qdrant, and Ollama.
 
+It allows Pastors to upload their sermon documents and let their congregation ask questions.
+
 ## Architecture
 
 ```
