@@ -9,6 +9,7 @@ yarn.lock
 dist/
 build/
 *.tsbuildinfo
+data/
 
 # Environment variables
 .env.local
