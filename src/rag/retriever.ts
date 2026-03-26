@@ -16,7 +16,7 @@ export async function createRetriever(
             },
         );
 
-        return store.asRetriever({ k: 5 });
+        return store.asRetriever({ k: 3 }); // Reduced from 5 to 3 for faster inference
     } catch (error) {
         console.error("Error creating retriever:", error);
         throw error;

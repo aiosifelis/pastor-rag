@@ -3,8 +3,9 @@ import { config } from "../config/env";
 
 export const llm = new Ollama({
     baseUrl: config.ollamaUrl,
-    model: "llama3",
+    model: "llama3.2:1b", // Smaller, faster model (was llama3 8B)
     temperature: 0,
+    numCtx: 2048, // Reduce context window for faster inference
 });
 
 export async function testLLMConnection() {

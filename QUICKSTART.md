@@ -146,6 +146,12 @@ docker ps | grep qdrant
 docker compose -f docker/qdrant.yml logs
 ```
 
+# Run docker
+
+```bash
+docker compose -f docker/qdrant.yml up -d
+```
+
 ### Ollama Issues
 
 ```bash
